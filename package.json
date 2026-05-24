@@ -6,6 +6,34 @@
   "publisher": "sirlouen",
   "license": "MIT",
   "author": "Manuel Camargo",
+  "icon": "images/icon.png",
+  "categories": [
+    "AI",
+    "Other"
+  ],
+  "keywords": [
+    "claude",
+    "claude code",
+    "anthropic",
+    "yolo",
+    "permissions",
+    "status bar",
+    "toggle",
+    "workspace",
+    "ai"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/SirLouen/claude-code-yolo-toggle.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SirLouen/claude-code-yolo-toggle/issues"
+  },
+  "homepage": "https://github.com/SirLouen/claude-code-yolo-toggle#readme",
+  "galleryBanner": {
+    "color": "#1f1f1f",
+    "theme": "dark"
+  },
   "engines": {
     "vscode": "^1.80.0"
   },

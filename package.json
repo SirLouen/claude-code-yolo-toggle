@@ -1,0 +1,39 @@
+{
+  "name": "claude-code-yolo-toggle",
+  "displayName": "Claude Code YOLO Toggle",
+  "description": "Status bar badge + click-to-toggle for Claude Code's permission mode, scoped per workspace.",
+  "version": "1.0.0",
+  "publisher": "sirlouen",
+  "license": "MIT",
+  "author": "Manuel Camargo",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "main": "./extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "claudeCodeYoloToggle.toggle",
+        "title": "Claude YOLO: Toggle permission mode (workspace)"
+      }
+    ],
+    "configuration": {
+      "title": "Claude YOLO Toggle",
+      "properties": {
+        "claudeYolo.enabled": {
+          "type": "boolean",
+          "default": false,
+          "scope": "resource",
+          "description": "Show the Claude YOLO badge in the status bar for this workspace."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "package": "vsce package"
+  },
+  "devDependencies": {}
+}

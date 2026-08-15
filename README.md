@@ -1,10 +1,10 @@
 # claude-code-yolo-toggle
 
 A tiny VSCode extension that adds a status bar badge reflecting Claude Code's
-permission mode in the **current workspace**, with a click-to-toggle action.
+permission mode, with a click-to-toggle action.
 
 Click the badge → flips `claudeCode.allowDangerouslySkipPermissions` and
-`claudeCode.initialPermissionMode` in workspace settings. Badge text/color
+`claudeCode.initialPermissionMode` in **user settings**. Badge text/color
 update reactively.
 
 - **Safe state** → `🛡️ Claude: Safe`
@@ -76,15 +76,21 @@ Add to the workspace file (`*.code-workspace`) or `.vscode/settings.json`:
 The badge will appear on the left side of the status bar. Click to flip.
 
 Other workspaces (without `claudeYolo.enabled: true`) won't see the badge,
-keeping the indicator scoped to projects that opt in.
+keeping the *indicator* scoped to projects that opt in — but remember the
+permission mode itself is machine-wide, so a flip here changes Claude Code
+everywhere.
+
+Toggling also removes any stale workspace-level copies of the two
+`claudeCode.*` settings that older versions of this extension wrote, so they
+cannot shadow the user-level value. On Claude Code `2.1.231+` VSCode refuses
+that cleanup write too — harmless, since machine-scoped settings in
+`.vscode/settings.json` are ignored when the value is resolved. Delete them by
+hand if you want the file tidy.
 
 ---
 
 ## Removing
 
 ```bash
-code --uninstall-extension local.claude-code-yolo-toggle
+code --uninstall-extension sirlouen.claude-code-yolo-toggle
 ```
-
-(Replace `local.claude-code-yolo-toggle` with whatever `publisher.name`
-ends up in `package.json` — see manifest.)

@@ -1,8 +1,8 @@
 {
   "name": "claude-code-yolo-toggle",
   "displayName": "Claude Code YOLO Toggle",
-  "description": "Status bar badge + click-to-toggle for Claude Code's permission mode, scoped per workspace.",
-  "version": "1.0.2",
+  "description": "Status bar badge + click-to-toggle for Claude Code's permission mode, with per-workspace badge opt-in.",
+  "version": "1.1.0",
   "publisher": "sirlouen",
   "license": "MIT",
   "author": "Manuel Camargo",
@@ -45,7 +45,7 @@
     "commands": [
       {
         "command": "claudeCodeYoloToggle.toggle",
-        "title": "Claude YOLO: Toggle permission mode (workspace)"
+        "title": "Claude YOLO: Toggle permission mode (user settings)"
       }
     ],
     "configuration": {

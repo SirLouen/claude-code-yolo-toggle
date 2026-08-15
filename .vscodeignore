@@ -1,8 +1,9 @@
 .vscode/**
 .git/**
+.github/**
 .gitignore
 node_modules/**
 *.vsix
 README.md
 .vscodeignore
-.svg
+**/*.svg
